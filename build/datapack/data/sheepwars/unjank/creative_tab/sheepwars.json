@@ -1,0 +1,46 @@
+{
+	"icon": {
+		"id": "minecraft:red_wool",
+		"components": {
+			"minecraft:item_name": {
+				"text": "Mouton Explosif",
+				"color": "red"
+			},
+			"minecraft:consumable": {
+				"consume_seconds": 1000000
+			},
+			"minecraft:use_effects": {
+				"can_sprint": true,
+				"speed_multiplier": 1.0
+			},
+			"minecraft:lore": [
+				{"text": "SheepWars","color": "blue","italic": true}
+			],
+			"minecraft:custom_data": {
+				"sheepwars": {"explosif": true},
+				"smithed": {"id": "sheepwars:explosif","origin": "sheepwars","ignore": {"functionality": true,"crafting": true}}
+			}
+		}
+	},
+	"title": "SheepWars",
+	"items": [
+		{
+			"type": "unjank:loot",
+			"loot": [
+				"sheepwars:i/explosif",
+				"sheepwars:i/tenebreux",
+				"sheepwars:i/glouton",
+				"sheepwars:i/sismique",
+				"sheepwars:i/foudroyant",
+				"sheepwars:i/incendiaire",
+				"sheepwars:i/glace",
+				"sheepwars:i/fragmentation",
+				"sheepwars:i/chercheur",
+				"sheepwars:i/distorsion",
+				"sheepwars:i/soutien",
+				"sheepwars:i/abordage",
+				"sheepwars:i/intergalactique"
+			]
+		}
+	]
+}

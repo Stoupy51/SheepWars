@@ -1,7 +1,7 @@
 
-#> sheepwars:v2.5.1/tick
+#> sheepwars:v2.5.2/tick
 #
-# @within	sheepwars:v2.5.1/load/tick_verification
+# @within	sheepwars:v2.5.2/load/tick_verification
 #
 
 # Global tick
