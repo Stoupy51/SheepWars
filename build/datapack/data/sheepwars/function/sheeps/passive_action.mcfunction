@@ -59,7 +59,7 @@ execute if entity @s[tag=sheepwars.distorsion,scores={sheepwars.data=170}] posit
 execute if entity @s[tag=sheepwars.distorsion] run particle dust{color:[0.5,0.0,0.5],scale:1} ~ ~ ~ 2 2 2 0 10
 
 # Soutien
-execute if entity @s[tag=sheepwars.soutien] run effect give @a[gamemode=!spectator,distance=..3,nbt=!{ActiveEffects:[{Id:10}]}] regeneration 4 2 true
+execute if entity @s[tag=sheepwars.soutien] run effect give @a[gamemode=!spectator,distance=..3,nbt=!{active_effects:[{id:"minecraft:regeneration"}]}] regeneration 4 2 true
 execute if entity @s[tag=sheepwars.soutien] run particle heart ~ ~ ~ 3 3 3 0 5
 
 # Intergalactique

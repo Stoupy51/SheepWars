@@ -2,7 +2,11 @@
 # ruff: noqa: E501
 # Imports
 from beet import Context
-from stewbeet import write_function
+from stewbeet import FORCELOAD_BLOCK, write_function, write_load_file
+
+# Constants
+BARREL: str = f"{FORCELOAD_BLOCK[0]} 4 {FORCELOAD_BLOCK[1]}"
+""" Where the sheep given to a player are drawn, away from the map and always loaded. """
 
 
 # Setup utils functions
@@ -75,7 +79,7 @@ function {ns}:utils/new_sheep
 
 ## Launch the entity
 # Get the motion of the entity by summoning a temporary marker
-execute at @s positioned 0 0 0 summon marker at @s run function {ns}:utils/get_marker_motion
+execute at @s positioned 0.0 0.0 0.0 summon marker at @s run function {ns}:utils/get_marker_motion
 
 # Apply the motion to the entity
 execute store result entity @s Motion[0] double 0.04 run data get storage {ns}:main Motion[0]
@@ -135,17 +139,21 @@ execute if score #health {ns}.data matches ..0 run function #{ns}:signals/player
 tag @s remove {ns}.damaged
 """)
 
+	write_load_file(f"""
+# Chunk of the barrel used to draw random sheep
+execute in minecraft:overworld run forceload add {FORCELOAD_BLOCK[0]} {FORCELOAD_BLOCK[1]}
+""")
 	write_function(f"{ns}:utils/random_give", f"""
 # Loot insert
-setblock 0 0 0 air
-setblock 0 0 0 barrel
-loot insert 0 0 0 loot {ns}:basic_drop
-execute if score #number_of_drops {ns}.data matches 2.. run loot insert 0 0 0 loot {ns}:basic_drop
-execute if score #number_of_drops {ns}.data matches 3.. run loot insert 0 0 0 loot {ns}:basic_drop
+execute in minecraft:overworld run setblock {BARREL} air
+execute in minecraft:overworld run setblock {BARREL} barrel
+execute in minecraft:overworld run loot insert {BARREL} loot {ns}:basic_drop
+execute if score #number_of_drops {ns}.data matches 2.. in minecraft:overworld run loot insert {BARREL} loot {ns}:basic_drop
+execute if score #number_of_drops {ns}.data matches 3.. in minecraft:overworld run loot insert {BARREL} loot {ns}:basic_drop
 
 ## Sheep count
 # Preparation of the storages
-data modify storage {ns}:main Items set from block 0 0 0 Items
+execute in minecraft:overworld run data modify storage {ns}:main Items set from block {BARREL} Items
 
 # Get the number of each sheep (starting from the end)
 execute store result score #c_intergalactique {ns}.data run data get storage {ns}:main Items[{{components:{{"minecraft:custom_data":{{{ns}:{{intergalactique:true}}}}}}}}].count
@@ -198,7 +206,7 @@ scoreboard players reset #c_explosif {ns}.data
 
 # Hand the stacks to the player and remove the container
 function {ns}:utils/give_items
-setblock 0 0 0 air
+execute in minecraft:overworld run setblock {BARREL} air
 
 # Reset input score
 scoreboard players reset #number_of_drops {ns}.data

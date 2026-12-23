@@ -27,7 +27,7 @@ function sheepwars:utils/new_sheep
 
 ## Launch the entity
 # Get the motion of the entity by summoning a temporary marker
-execute at @s positioned 0 0 0 summon marker at @s run function sheepwars:utils/get_marker_motion
+execute at @s positioned 0.0 0.0 0.0 summon marker at @s run function sheepwars:utils/get_marker_motion
 
 # Apply the motion to the entity
 execute store result entity @s Motion[0] double 0.04 run data get storage sheepwars:main Motion[0]

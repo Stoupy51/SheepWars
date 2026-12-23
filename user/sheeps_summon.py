@@ -44,7 +44,7 @@ scoreboard players set #success {ns}.data 1
 #
 
 # Summon the sheep
-summon sheep ^ ^1 ^1 {{DeathLootTable:"{ns}:i/chercheur",Color:5b,Tags:["{ns}.sheep","{ns}.explode","{ns}.chercheur","{ns}.new"],Passengers:[{{id:"minecraft:husk",Silent:1b,Invulnerable:1b,NoAI:1b,DeathLootTable:"minecraft:empty",IsBaby:1b,Tags:["{ns}.chercheur_rider"],active_effects:[{{id:"minecraft:invisibility",amplifier:1,duration:20000000,show_particles:0b}}],Attributes:[{{Name:attack_damage,Base:0}}]}}]}}
+summon sheep ^ ^1 ^1 {{DeathLootTable:"{ns}:i/chercheur",Color:5b,Tags:["{ns}.sheep","{ns}.explode","{ns}.chercheur","{ns}.new"],Passengers:[{{id:"minecraft:husk",Silent:1b,Invulnerable:1b,NoAI:1b,DeathLootTable:"minecraft:empty",IsBaby:1b,Tags:["{ns}.chercheur_rider"],active_effects:[{{id:"minecraft:invisibility",amplifier:1,duration:20000000,show_particles:0b}}],attributes:[{{id:"minecraft:attack_damage",base:0}}]}}]}}
 
 # Store player's rotation and UUID
 data modify storage {ns}:main Rotation set from entity @s Rotation

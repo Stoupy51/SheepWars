@@ -5,15 +5,15 @@
 #
 
 # Loot insert
-setblock 0 0 0 air
-setblock 0 0 0 barrel
-loot insert 0 0 0 loot sheepwars:basic_drop
-execute if score #number_of_drops sheepwars.data matches 2.. run loot insert 0 0 0 loot sheepwars:basic_drop
-execute if score #number_of_drops sheepwars.data matches 3.. run loot insert 0 0 0 loot sheepwars:basic_drop
+execute in minecraft:overworld run setblock -30000000 4 1600 air
+execute in minecraft:overworld run setblock -30000000 4 1600 barrel
+execute in minecraft:overworld run loot insert -30000000 4 1600 loot sheepwars:basic_drop
+execute if score #number_of_drops sheepwars.data matches 2.. in minecraft:overworld run loot insert -30000000 4 1600 loot sheepwars:basic_drop
+execute if score #number_of_drops sheepwars.data matches 3.. in minecraft:overworld run loot insert -30000000 4 1600 loot sheepwars:basic_drop
 
 ## Sheep count
 # Preparation of the storages
-data modify storage sheepwars:main Items set from block 0 0 0 Items
+execute in minecraft:overworld run data modify storage sheepwars:main Items set from block -30000000 4 1600 Items
 
 # Get the number of each sheep (starting from the end)
 execute store result score #c_intergalactique sheepwars.data run data get storage sheepwars:main Items[{components:{"minecraft:custom_data":{sheepwars:{intergalactique:true}}}}].count
@@ -66,7 +66,7 @@ scoreboard players reset #c_explosif sheepwars.data
 
 # Hand the stacks to the player and remove the container
 function sheepwars:utils/give_items
-setblock 0 0 0 air
+execute in minecraft:overworld run setblock -30000000 4 1600 air
 
 # Reset input score
 scoreboard players reset #number_of_drops sheepwars.data

@@ -9,6 +9,9 @@ tellraw @a[tag=convention.debug] {"text":"[Loaded SheepWars v2.5.2]","color":"gr
 scoreboard players set #sheepwars.loaded load.status 1
 function sheepwars:v2.5.2/load/set_items_storage
 
+# Chunk of the barrel used to draw random sheep
+execute in minecraft:overworld run forceload add -30000000 1600
+
 ## Scoreboards
 # Data scoreboard for math and stuff
 scoreboard objectives add sheepwars.data dummy
