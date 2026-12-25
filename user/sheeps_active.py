@@ -23,7 +23,7 @@ execute positioned ~ ~ ~4 run function {ns}:sheeps/active/glace/2nd_dimension
 execute positioned ~ ~ ~3 run function {ns}:sheeps/active/glace/2nd_dimension
 execute positioned ~ ~ ~2 run function {ns}:sheeps/active/glace/2nd_dimension
 execute positioned ~ ~ ~1 run function {ns}:sheeps/active/glace/2nd_dimension
-execute positioned ~ ~ ~0 run function {ns}:sheeps/active/glace/2nd_dimension
+execute positioned ~ ~ ~ run function {ns}:sheeps/active/glace/2nd_dimension
 execute positioned ~ ~ ~-1 run function {ns}:sheeps/active/glace/2nd_dimension
 execute positioned ~ ~ ~-2 run function {ns}:sheeps/active/glace/2nd_dimension
 execute positioned ~ ~ ~-3 run function {ns}:sheeps/active/glace/2nd_dimension
@@ -45,7 +45,7 @@ execute positioned ~ ~4 ~ run function {ns}:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~3 ~ run function {ns}:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~2 ~ run function {ns}:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~1 ~ run function {ns}:sheeps/active/glace/3rd_dimension
-execute positioned ~ ~0 ~ run function {ns}:sheeps/active/glace/3rd_dimension
+execute positioned ~ ~ ~ run function {ns}:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~-1 ~ run function {ns}:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~-2 ~ run function {ns}:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~-3 ~ run function {ns}:sheeps/active/glace/3rd_dimension
@@ -88,7 +88,7 @@ execute positioned ~4 ~ ~ run function {ns}:sheeps/active/glace/1st_dimension
 execute positioned ~3 ~ ~ run function {ns}:sheeps/active/glace/1st_dimension
 execute positioned ~2 ~ ~ run function {ns}:sheeps/active/glace/1st_dimension
 execute positioned ~1 ~ ~ run function {ns}:sheeps/active/glace/1st_dimension
-execute positioned ~0 ~ ~ run function {ns}:sheeps/active/glace/1st_dimension
+execute positioned ~ ~ ~ run function {ns}:sheeps/active/glace/1st_dimension
 execute positioned ~-1 ~ ~ run function {ns}:sheeps/active/glace/1st_dimension
 execute positioned ~-2 ~ ~ run function {ns}:sheeps/active/glace/1st_dimension
 execute positioned ~-3 ~ ~ run function {ns}:sheeps/active/glace/1st_dimension

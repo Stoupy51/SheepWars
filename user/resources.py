@@ -19,6 +19,7 @@ def setup_resources(ctx: Context) -> None:
 
 	json_content = {"pools":[{"rolls":{"type":"minecraft:uniform","min":1,"max":{"type":"minecraft:uniform","min":1,"max":2}},"entries":[{"type":"minecraft:loot_table","weight":20,"value":f"{ns}:i/explosif"},{"type":"minecraft:loot_table","weight":12,"value":f"{ns}:i/tenebreux"},{"type":"minecraft:loot_table","weight":12,"value":f"{ns}:i/glouton"},{"type":"minecraft:loot_table","weight":12,"value":f"{ns}:i/sismique"},{"type":"minecraft:loot_table","weight":12,"value":f"{ns}:i/foudroyant"},{"type":"minecraft:loot_table","weight":12,"value":f"{ns}:i/incendiaire"},{"type":"minecraft:loot_table","weight":12,"value":f"{ns}:i/glace"},{"type":"minecraft:loot_table","weight":8,"value":f"{ns}:i/fragmentation"},{"type":"minecraft:loot_table","weight":8,"value":f"{ns}:i/chercheur"},{"type":"minecraft:loot_table","weight":8,"value":f"{ns}:i/distorsion"},{"type":"minecraft:loot_table","weight":8,"value":f"{ns}:i/soutien"},{"type":"minecraft:loot_table","weight":8,"value":f"{ns}:i/abordage"},{"type":"minecraft:loot_table","weight":2,"value":f"{ns}:i/intergalactique"}]}]}
 	ctx.data[ns].loot_tables["basic_drop"] = set_json_encoder(LootTable(json_content), max_level=-1)
+	ctx.data[ns].loot_tables["empty"] = set_json_encoder(LootTable({}), max_level=-1)
 
 	json_content = {"type":"minecraft:entity_properties","entity":"this","predicate":{"vehicle":{}}}
 	ctx.data[ns].predicates["has_vehicle"] = set_json_encoder(Predicate(json_content), max_level=-1)

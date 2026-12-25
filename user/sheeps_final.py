@@ -138,10 +138,10 @@ execute as @a[tag={ns}.damaged] run function {ns}:utils/player_damaged
 function realistic_explosion:explode
 
 ## Summon 4 new sheeps
-summon sheep ~1 ~ ~1 {{Tags:["{ns}.sheep","{ns}.explode","{ns}.fragmentation_part","{ns}.new"],Color:8,DeathLootTable:"minecraft:empty",Age:-1200s,Motion:[0.2d,0.5d,0.2d]}}
-summon sheep ~1 ~ ~-1 {{Tags:["{ns}.sheep","{ns}.explode","{ns}.fragmentation_part","{ns}.new"],Color:8,DeathLootTable:"minecraft:empty",Age:-1200s,Motion:[0.2d,0.5d,-0.2d]}}
-summon sheep ~-1 ~ ~1 {{Tags:["{ns}.sheep","{ns}.explode","{ns}.fragmentation_part","{ns}.new"],Color:8,DeathLootTable:"minecraft:empty",Age:-1200s,Motion:[-0.2d,0.5d,0.2d]}}
-summon sheep ~-1 ~ ~-1 {{Tags:["{ns}.sheep","{ns}.explode","{ns}.fragmentation_part","{ns}.new"],Color:8,DeathLootTable:"minecraft:empty",Age:-1200s,Motion:[-0.2d,0.5d,-0.2d]}}
+summon sheep ~1 ~ ~1 {{Tags:["{ns}.sheep","{ns}.explode","{ns}.fragmentation_part","{ns}.new"],Color:8,DeathLootTable:"{ns}:empty",Age:-1200s,Motion:[0.2d,0.5d,0.2d]}}
+summon sheep ~1 ~ ~-1 {{Tags:["{ns}.sheep","{ns}.explode","{ns}.fragmentation_part","{ns}.new"],Color:8,DeathLootTable:"{ns}:empty",Age:-1200s,Motion:[0.2d,0.5d,-0.2d]}}
+summon sheep ~-1 ~ ~1 {{Tags:["{ns}.sheep","{ns}.explode","{ns}.fragmentation_part","{ns}.new"],Color:8,DeathLootTable:"{ns}:empty",Age:-1200s,Motion:[-0.2d,0.5d,0.2d]}}
+summon sheep ~-1 ~ ~-1 {{Tags:["{ns}.sheep","{ns}.explode","{ns}.fragmentation_part","{ns}.new"],Color:8,DeathLootTable:"{ns}:empty",Age:-1200s,Motion:[-0.2d,0.5d,-0.2d]}}
 execute as @e[type=sheep,tag={ns}.new] run function {ns}:utils/new_sheep
 
 # Remove the tag from the owner

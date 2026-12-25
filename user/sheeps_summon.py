@@ -18,7 +18,7 @@ def setup_sheeps_summon_functions(ctx: Context) -> None:
 #
 
 # Summon the sheep
-summon sheep ^ ^1 ^1 {{Tags:["{ns}.sheep","{ns}.abordage","{ns}.new","{ns}.to_ride"],Color:0,DeathLootTable:"minecraft:empty"}}
+summon sheep ^ ^1 ^1 {{Tags:["{ns}.sheep","{ns}.abordage","{ns}.new","{ns}.to_ride"],Color:0,DeathLootTable:"{ns}:empty"}}
 
 # Store player's rotation
 data modify storage {ns}:main Rotation set from entity @s Rotation
@@ -44,7 +44,7 @@ scoreboard players set #success {ns}.data 1
 #
 
 # Summon the sheep
-summon sheep ^ ^1 ^1 {{DeathLootTable:"{ns}:i/chercheur",Color:5b,Tags:["{ns}.sheep","{ns}.explode","{ns}.chercheur","{ns}.new"],Passengers:[{{id:"minecraft:husk",Silent:1b,Invulnerable:1b,NoAI:1b,DeathLootTable:"minecraft:empty",IsBaby:1b,Tags:["{ns}.chercheur_rider"],active_effects:[{{id:"minecraft:invisibility",amplifier:1,duration:20000000,show_particles:0b}}],attributes:[{{id:"minecraft:attack_damage",base:0}}]}}]}}
+summon sheep ^ ^1 ^1 {{DeathLootTable:"{ns}:i/chercheur",Color:5b,Tags:["{ns}.sheep","{ns}.explode","{ns}.chercheur","{ns}.new"],Passengers:[{{id:"minecraft:husk",Silent:1b,Invulnerable:1b,NoAI:1b,DeathLootTable:"{ns}:empty",IsBaby:1b,Tags:["{ns}.chercheur_rider"],active_effects:[{{id:"minecraft:invisibility",amplifier:1,duration:20000000,show_particles:0b}}],attributes:[{{id:"minecraft:attack_damage",base:0}}]}}]}}
 
 # Store player's rotation and UUID
 data modify storage {ns}:main Rotation set from entity @s Rotation
@@ -212,7 +212,7 @@ scoreboard players set #success {ns}.data 1
 #
 
 # Summon the sheep
-summon sheep ^ ^1 ^1 {{Tags:["{ns}.sheep","{ns}.intergalactique","{ns}.new"],Color:11,DeathLootTable:"minecraft:empty"}}
+summon sheep ^ ^1 ^1 {{Tags:["{ns}.sheep","{ns}.intergalactique","{ns}.new"],Color:11,DeathLootTable:"{ns}:empty"}}
 
 # Store player's rotation
 data modify storage {ns}:main Rotation set from entity @s Rotation
@@ -254,7 +254,7 @@ scoreboard players set #success {ns}.data 1
 #
 
 # Summon the sheep
-summon sheep ^ ^1 ^1 {{Tags:["{ns}.sheep","{ns}.soutien","{ns}.new"],Color:6,DeathLootTable:"minecraft:empty"}}
+summon sheep ^ ^1 ^1 {{Tags:["{ns}.sheep","{ns}.soutien","{ns}.new"],Color:6,DeathLootTable:"{ns}:empty"}}
 
 # Store player's rotation
 data modify storage {ns}:main Rotation set from entity @s Rotation
