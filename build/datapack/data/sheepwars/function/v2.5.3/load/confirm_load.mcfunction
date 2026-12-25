@@ -1,13 +1,13 @@
 
-#> sheepwars:v2.5.2/load/confirm_load
+#> sheepwars:v2.5.3/load/confirm_load
 #
-# @within	sheepwars:v2.5.2/load/valid_dependencies
+# @within	sheepwars:v2.5.3/load/valid_dependencies
 #
 
 # Confirm load
-tellraw @a[tag=convention.debug] {"text":"[Loaded SheepWars v2.5.2]","color":"green"}
+tellraw @a[tag=convention.debug] {"text":"[Loaded SheepWars v2.5.3]","color":"green"}
 scoreboard players set #sheepwars.loaded load.status 1
-function sheepwars:v2.5.2/load/set_items_storage
+function sheepwars:v2.5.3/load/set_items_storage
 
 # Chunk of the barrel used to draw random sheep
 execute in minecraft:overworld run forceload add -30000000 1600

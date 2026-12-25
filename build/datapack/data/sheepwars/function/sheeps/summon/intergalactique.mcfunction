@@ -9,7 +9,7 @@
 #
 
 # Summon the sheep
-summon sheep ^ ^1 ^1 {Tags:["sheepwars.sheep","sheepwars.intergalactique","sheepwars.new"],Color:11,DeathLootTable:"minecraft:empty"}
+summon sheep ^ ^1 ^1 {Tags:["sheepwars.sheep","sheepwars.intergalactique","sheepwars.new"],Color:11,DeathLootTable:"sheepwars:empty"}
 
 # Store player's rotation
 data modify storage sheepwars:main Rotation set from entity @s Rotation

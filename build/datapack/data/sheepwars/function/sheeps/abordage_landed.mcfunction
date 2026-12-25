@@ -3,7 +3,7 @@
 #
 # @executed	as @a[tag=sheepwars.abordage_rider,predicate=!...]
 #
-# @within	sheepwars:v2.5.2/tick [ as @a[tag=sheepwars.abordage_rider,predicate=!...] ]
+# @within	sheepwars:v2.5.3/tick [ as @a[tag=sheepwars.abordage_rider,predicate=!...] ]
 #
 
 attribute @s safe_fall_distance modifier remove sheepwars:abordage

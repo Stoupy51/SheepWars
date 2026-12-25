@@ -8,7 +8,7 @@
 #			sheepwars:sheeps/active/glace/1st_dimension [ positioned ~ ~ ~3 ]
 #			sheepwars:sheeps/active/glace/1st_dimension [ positioned ~ ~ ~2 ]
 #			sheepwars:sheeps/active/glace/1st_dimension [ positioned ~ ~ ~1 ]
-#			sheepwars:sheeps/active/glace/1st_dimension [ positioned ~ ~ ~0 ]
+#			sheepwars:sheeps/active/glace/1st_dimension [ positioned ~ ~ ~ ]
 #			sheepwars:sheeps/active/glace/1st_dimension [ positioned ~ ~ ~-1 ]
 #			sheepwars:sheeps/active/glace/1st_dimension [ positioned ~ ~ ~-2 ]
 #			sheepwars:sheeps/active/glace/1st_dimension [ positioned ~ ~ ~-3 ]
@@ -24,7 +24,7 @@ execute positioned ~ ~4 ~ run function sheepwars:sheeps/active/glace/3rd_dimensi
 execute positioned ~ ~3 ~ run function sheepwars:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~2 ~ run function sheepwars:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~1 ~ run function sheepwars:sheeps/active/glace/3rd_dimension
-execute positioned ~ ~0 ~ run function sheepwars:sheeps/active/glace/3rd_dimension
+execute positioned ~ ~ ~ run function sheepwars:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~-1 ~ run function sheepwars:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~-2 ~ run function sheepwars:sheeps/active/glace/3rd_dimension
 execute positioned ~ ~-3 ~ run function sheepwars:sheeps/active/glace/3rd_dimension

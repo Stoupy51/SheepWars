@@ -1,7 +1,7 @@
 
-#> sheepwars:v2.5.2/load/set_items_storage
+#> sheepwars:v2.5.3/load/set_items_storage
 #
-# @within	sheepwars:v2.5.2/load/confirm_load
+# @within	sheepwars:v2.5.3/load/confirm_load
 #
 
 # Items storage

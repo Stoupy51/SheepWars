@@ -8,7 +8,7 @@
 #			sheepwars:sheeps/active/glace/2nd_dimension [ positioned ~ ~3 ~ ]
 #			sheepwars:sheeps/active/glace/2nd_dimension [ positioned ~ ~2 ~ ]
 #			sheepwars:sheeps/active/glace/2nd_dimension [ positioned ~ ~1 ~ ]
-#			sheepwars:sheeps/active/glace/2nd_dimension [ positioned ~ ~0 ~ ]
+#			sheepwars:sheeps/active/glace/2nd_dimension [ positioned ~ ~ ~ ]
 #			sheepwars:sheeps/active/glace/2nd_dimension [ positioned ~ ~-1 ~ ]
 #			sheepwars:sheeps/active/glace/2nd_dimension [ positioned ~ ~-2 ~ ]
 #			sheepwars:sheeps/active/glace/2nd_dimension [ positioned ~ ~-3 ~ ]
