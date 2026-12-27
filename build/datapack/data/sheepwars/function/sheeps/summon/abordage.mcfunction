@@ -22,6 +22,10 @@ ride @s dismount
 ride @s mount @n[tag=sheepwars.to_ride]
 tag @e[tag=sheepwars.to_ride] remove sheepwars.to_ride
 
+# Protect the rider from a fall it did not choose, until it lands again
+attribute @s safe_fall_distance modifier add sheepwars:abordage 1024 add_value
+tag @s add sheepwars.abordage_rider
+
 # Success
 scoreboard players set #success sheepwars.data 1
 

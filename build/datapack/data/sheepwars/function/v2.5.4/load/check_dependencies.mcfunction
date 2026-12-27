@@ -1,7 +1,7 @@
 
-#> sheepwars:v2.5.3/load/check_dependencies
+#> sheepwars:v2.5.4/load/check_dependencies
 #
-# @within	sheepwars:v2.5.3/load/secondary
+# @within	sheepwars:v2.5.4/load/secondary
 #
 
 ## Check if SheepWars is loadable (dependencies)
