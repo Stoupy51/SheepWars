@@ -31,6 +31,10 @@ ride @s dismount
 ride @s mount @n[tag={ns}.to_ride]
 tag @e[tag={ns}.to_ride] remove {ns}.to_ride
 
+# Protect the rider from a fall it did not choose, until it lands again
+attribute @s safe_fall_distance modifier add {ns}:abordage 1024 add_value
+tag @s add {ns}.abordage_rider
+
 # Success
 scoreboard players set #success {ns}.data 1
 """)
